@@ -1,16 +1,36 @@
-# React + Vite
+Caution Coffee and Supply (Rehaul)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Hello, this is my quiz 1 submission. For context, the startup I chose is Caution Coffee and Supply, a specialty café, roastery, and coffee supply/equipment store in Angeles City, Pampanga (Angeles–Magalang Rd, Pulung Cacutud).
 
-Currently, two official plugins are available:
+I built a rehaul of the website as a React Single-Page Application (SPA) because standard multi-page or template-heavy storefronts often feel clunky, slow to navigate, or cluttered when browsing beans, bar supplies, and equipment. The goal here was to keep the interface clean, direct, and easy to use using dark charcoal, warm ivory text, caution-yellow accents, Cormorant Garamond and Plus Jakarta Sans fonts, and plain Bootstrap styling without bloated extras.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Routes and Screens:
 
-## React Compiler
+- Home: The main landing view introducing Caution Coffee and Supply, its theme, and quick access to the offerings and shopping flow.
+- Catalog: Displays products (coffee beans, café supplies, and equipment/leasing) with category filtering, option/size selection, pricing in `₱`, and Add to Cart actions.
+- Services: Outlines the roastery, supply, and equipment/bar support services offered by Caution Coffee and Supply.
+- About: Covers the startup's background in Angeles City, Pampanga, what it focuses on, and the team behind it.
+- Contact: Shows store location/contact details and an inquiry section for orders, supplies, or equipment questions.
+- Fallback: Redirects unknown routes back to `/` so users don't get stuck on a broken path.
+- Cart Drawer & Checkout View: Clicking the yellow cart icon in the header opens the slide-out cart drawer where you can change quantities, remove items, check the subtotal, and open the checkout view (contact, `Ship` or `Pickup` delivery, payment method, billing address option, optional tip, and total summary).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Disclaimer: This project was created as an academic/quiz web development build and is not an official commercial storefront operated by Caution Coffee and Supply.
 
-## Expanding the ESLint configuration
+How to Clone, Install, and Run: (Windows)
+1. Install Git and Node.js (LTS).
+2. Clone the repo and enter the folder:
+   git clone https://github.com/Jemimah97/caution-coffee-rehaul.git
+   cd caution-coffee-rehaul
+3. Install packages and start the dev server:
+   npm install
+   npm run dev
+4. Open the local URL shown in the terminal.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+How to Clone, Install, and Run: (macOS)
+1. Install Git and Node.js (LTS).
+2. Clone the repo and enter the folder:
+   git clone https://github.com/Jemimah97/caution-coffee-rehaul.git
+3. Install packages and start the dev server:
+   npm install
+   npm run dev
+4. Open the local URL shown in the terminal.
