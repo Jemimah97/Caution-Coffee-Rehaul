@@ -1,6 +1,6 @@
 Caution Coffee and Supply (Rehaul)
 
-Hello, this is my quiz 1 submission. For context, the startup I chose is Caution Coffee and Supply, a specialty café, roastery, and coffee supply/equipment store in Angeles City, Pampanga (Angeles–Magalang Rd, Pulung Cacutud).
+Hello, this is my quiz 1 and 2 submission. For context, the startup I chose is Caution Coffee and Supply, a specialty café, roastery, and coffee supply/equipment store in Angeles City, Pampanga (Angeles–Magalang Rd, Pulung Cacutud).
 
 I built a rehaul of the website as a React Single-Page Application (SPA) because standard multi-page or template-heavy storefronts often feel clunky, slow to navigate, or cluttered when browsing beans, bar supplies, and equipment. The goal here was to keep the interface clean, direct, and easy to use using dark charcoal, warm ivory text, caution-yellow accents, Cormorant Garamond and Plus Jakarta Sans fonts, and plain Bootstrap styling without bloated extras.
 
@@ -30,6 +30,7 @@ How to Clone, Install, and Run: (macOS)
 1. Install Git and Node.js (LTS).
 2. Clone the repo and enter the folder:
    git clone https://github.com/Jemimah97/caution-coffee-rehaul.git
+   cd caution-coffee-rehaul
 3. Install packages and start the dev server:
    npm install
    npm run dev
