@@ -1,63 +1,97 @@
 :root {
+  --caution-bg: #111111;
+  --caution-panel: #171717;
+  --caution-elevated: #1e1e1e;
   --caution-yellow: #f5b700;
-  --caution-dark: #111111;
-  --caution-charcoal: #222222;
+  --caution-yellow-hover: #ffca28;
+  --caution-text-primary: #f7f4ec;
+  --caution-text-secondary: #c7c1b4;
+  --caution-text-muted: #9a9386;
+  --caution-border: #2c2a25;
 }
 
 body {
-  background-color: var(--caution-dark);
-  color: #f8f9fa;
-  overflow-x: hidden;
+  margin: 0;
+  background-color: var(--caution-bg);
+  color: var(--caution-text-primary);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.display-1,
+.display-2,
+.display-3,
+.display-4,
+.display-5,
+.display-6,
+.card-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: var(--caution-text-primary);
+  letter-spacing: 0.01em;
+}
+
+h4,
+h5,
+h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--caution-text-primary);
+  letter-spacing: 0.02em;
 }
 
 .caution-accent-bar {
   width: 44px;
-  height: 4px;
+  height: 3px;
   background-color: var(--caution-yellow);
 }
 
-.caution-hero-band {
-  background:
-    linear-gradient(rgba(10, 10, 10, 0.72), rgba(10, 10, 10, 0.82)),
-    radial-gradient(circle at top center, rgba(245, 183, 0, 0.22), transparent 60%);
-  border-bottom: 1px solid rgba(245, 183, 0, 0.25);
-}
-
+.caution-hero-band,
 .caution-panel-dark {
-  background-color: var(--caution-dark);
+  background-color: var(--caution-bg);
+  color: var(--caution-text-primary);
 }
 
 .caution-panel-charcoal {
-  background-color: var(--caution-charcoal);
+  background-color: var(--caution-panel);
+  color: var(--caution-text-primary);
 }
 
-.caution-photo-placeholder {
-  min-height: 280px;
-  background: linear-gradient(135deg, #2b2b2b 0%, #171717 100%);
-  border-left: 1px solid rgba(255, 255, 255, 0.08);
+.text-white-50 {
+  color: var(--caution-text-secondary) !important;
+}
+
+.text-warning {
+  color: var(--caution-yellow) !important;
 }
 
 .btn-caution {
   background-color: var(--caution-yellow);
-  border-color: var(--caution-yellow);
+  border: 1px solid var(--caution-yellow);
   color: #111111;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-weight: 700;
+  font-size: 0.85rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
 .btn-caution:hover,
 .btn-caution:focus {
-  background-color: #ffca2c;
-  border-color: #ffca2c;
+  background-color: var(--caution-yellow-hover);
+  border-color: var(--caution-yellow-hover);
   color: #111111;
 }
 
 .btn-caution-outline {
   background-color: transparent;
-  border: 1.5px solid var(--caution-yellow);
+  border: 1px solid var(--caution-yellow);
   color: var(--caution-yellow);
-  font-weight: 700;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
